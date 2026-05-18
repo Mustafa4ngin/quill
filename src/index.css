@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", ui-serif, Georgia, serif;
+
+  --color-paper: #f3eee4;
+  --color-paper-2: #e8e1d3;
+  --color-paper-3: #d9d0be;
+  --color-ink: #1c1914;
+  --color-hush: #6f675c;
+  --color-rule: #d4cbb8;
+  --color-pine: #3d5340;
+  --color-pine-deep: #2c3c2e;
+  --color-brick: #c46a3a;
+  --color-clay: #b8864a;
+}
+
+html.dark {
+  --color-paper: #141612;
+  --color-paper-2: #1c1f19;
+  --color-paper-3: #282c24;
+  --color-ink: #ece6da;
+  --color-hush: #9a9386;
+  --color-rule: #34382f;
+  --color-pine: #8eae90;
+  --color-pine-deep: #b4cbb4;
+  --color-brick: #e08a62;
+  --color-clay: #d4a25c;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-pine) 28%, transparent);
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
