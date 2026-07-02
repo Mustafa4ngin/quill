@@ -18,7 +18,7 @@ export function Settings() {
 
   return (
     <div>
-      <PageHeader title="Settings" subtitle="Name, money, and how it looks." />
+      <PageHeader title="Settings" subtitle="Name, currency, and how it looks." />
 
       <form
         className="max-w-lg space-y-3"
