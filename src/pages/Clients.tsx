@@ -115,7 +115,7 @@ export function Clients() {
             <li key={client.id} className="relative">
               <Link
                 to={`/clients/${client.id}`}
-                className="block rounded-lg border border-rule bg-paper-2/40 p-4 hover:border-pine/40 hover:bg-paper-2/80"
+                className="block rounded-lg border border-rule bg-paper-2/50 p-4 hover:border-pine/35 hover:bg-paper-2"
               >
                 <div className="flex items-start justify-between gap-2 pr-8">
                   <div className="min-w-0">
