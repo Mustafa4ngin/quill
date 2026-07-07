@@ -91,7 +91,7 @@ export function Invoices() {
       {rows.length === 0 ? (
         <Empty
           title={store.invoices.length === 0 ? "No invoices" : "Nothing matches"}
-          body={store.invoices.length === 0 ? "Create one when you are ready to bill." : undefined}
+          body={store.invoices.length === 0 ? "Write one when the work is ready to bill." : undefined}
         />
       ) : (
         <div className="overflow-x-auto rounded-lg border border-rule">
