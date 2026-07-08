@@ -23,7 +23,7 @@ export function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
         <p className="mt-1 text-xs text-hush">{profile.name}</p>
       </div>
 
-      <nav className="mt-8 flex flex-1 flex-col gap-0.5">
+      <nav className="mt-8 flex flex-1 flex-col gap-1">
         {links.map((link) => (
           <NavLink
             key={link.to}
