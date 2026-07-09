@@ -64,7 +64,7 @@ export function Projects() {
           <Input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Search projects"
+            placeholder="Search name or client"
             className="pl-9"
           />
         </div>
