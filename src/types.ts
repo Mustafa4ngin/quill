@@ -68,5 +68,5 @@ export type Profile = {
   name: string;
   studio: string;
   email: string;
-  currency: string;
+  currency: "USD" | "EUR" | "GBP" | "SEK" | string;
 };
