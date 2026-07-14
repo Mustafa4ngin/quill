@@ -93,7 +93,7 @@ export function InvoiceSheet({
       ) : null}
 
       <p className="mt-16 text-xs text-[#6f675c]">
-        Payable to {profile.name}. Print from the browser if you need a copy.
+        Payable to {profile.name}. Use the browser print dialog if you need a copy.
       </p>
     </article>
   );
