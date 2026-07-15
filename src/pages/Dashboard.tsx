@@ -67,7 +67,7 @@ export function Dashboard() {
           </div>
           <ul className="divide-y divide-rule rounded-lg border border-rule">
             {activeProjects.length === 0 ? (
-              <li className="px-4 py-8 text-center text-sm text-hush">Nothing active right now.</li>
+              <li className="px-4 py-8 text-center text-sm text-hush">Nothing in flight right now.</li>
             ) : (
               activeProjects.map((p) => {
                 const client = clients.find((c) => c.id === p.clientId);
